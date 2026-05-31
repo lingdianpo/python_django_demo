@@ -1,1 +1,1 @@
-# python_django_demo
+# python django框架api的demo
